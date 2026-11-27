@@ -86,7 +86,7 @@ Reads the recordings (without changing them), writes `analysis/output/final_metr
 
 - Each CSV keeps the Uno's sequence number, scan time and per-finger start/end times next to the laptop's receipt time. Missing scans are left as gaps, never filled in.
 - Values are the capacitance estimates from the Capacitor library in pF. They are not calibrated to force.
-- Recordings from 3 to 19 November were made over USB, and those from 26 November over Wi-Fi. `thumb_press_2026-11-26_16-48-12_479681` is an aborted start with only a header.
+- Recordings from 3 to 19 November were made over USB, and those from 26 November over Wi-Fi.
 - The trials used in the report are listed in its appendix.
 
 ## Acknowledgements
