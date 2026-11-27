@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+analysis/output/recording_review/
+analysis/output/first_test/
+exploratory/output/

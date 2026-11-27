@@ -1,0 +1,142 @@
+[
+  {
+    "recording": "index_press_2026-11-26_16-49-16_582006",
+    "mode": "upload",
+    "lines": 2004,
+    "requests": 5,
+    "bytes_sent": 294343,
+    "total_ms": 1668.2591999415308,
+    "throughput_kB_s": 176.4372107226,
+    "finished_utc": "2026-11-27T14:40:05.529605+00:00"
+  },
+  {
+    "recording": "middle_press_2026-11-26_16-50-24_020866",
+    "mode": "stream",
+    "speed": 10.0,
+    "lines": 2013,
+    "batches": 67,
+    "successful_writes": 67,
+    "failed_writes": 0,
+    "bytes_sent": 297998,
+    "write_rtt_ms": {
+      "median": 188.96780000068247,
+      "p95": 240.44279986992478,
+      "max": 315.87759987451136
+    },
+    "deliveries_observed": 67,
+    "delivery_ms": {
+      "median": 183.91895294189453,
+      "p95": 235.49818992614746,
+      "max": 315.1836395263672
+    },
+    "finished_utc": "2026-11-27T14:40:27.925853+00:00"
+  },
+  {
+    "recording": "wireless_5min_retry_2026-11-26_17-02-29_955760",
+    "mode": "stream",
+    "speed": 1.0,
+    "lines": 12454,
+    "batches": 438,
+    "successful_writes": 438,
+    "failed_writes": 0,
+    "bytes_sent": 1855507,
+    "write_rtt_ms": {
+      "median": 201.980649959296,
+      "p95": 268.38270016014576,
+      "max": 981.5090999472886
+    },
+    "deliveries_observed": 438,
+    "delivery_ms": {
+      "median": 204.46908473968506,
+      "p95": 289.109468460083,
+      "max": 987.7274036407471
+    },
+    "finished_utc": "2026-11-27T14:46:07.632227+00:00"
+  },
+  {
+    "recording": "thumb_press_retry_2026-11-26_17-09-48_690455",
+    "mode": "upload",
+    "lines": 2131,
+    "requests": 5,
+    "bytes_sent": 315351,
+    "total_ms": 1475.6773000117391,
+    "throughput_kB_s": 213.69916037706304,
+    "finished_utc": "2026-11-27T14:46:26.012918+00:00"
+  },
+  {
+    "recording": "ring_press_retry2_2026-11-26_17-13-16_907328",
+    "mode": "upload",
+    "lines": 1684,
+    "requests": 4,
+    "bytes_sent": 248958,
+    "total_ms": 1103.801499819383,
+    "throughput_kB_s": 225.54598815161734,
+    "finished_utc": "2026-11-27T14:46:27.702478+00:00"
+  },
+  {
+    "recording": "wireless_5min_retry_2026-11-26_17-02-29_955760",
+    "mode": "verify",
+    "local_lines": 12454,
+    "cloud_lines": 12454,
+    "identical_lines": 12454,
+    "header_match": true,
+    "complete_match": true,
+    "download_ms": 951.2492001522332,
+    "finished_utc": "2026-11-27T14:46:29.110317+00:00"
+  },
+  {
+    "recording": "thumb_press_retry_2026-11-26_17-09-48_690455",
+    "mode": "verify",
+    "local_lines": 2131,
+    "cloud_lines": 2131,
+    "identical_lines": 2131,
+    "header_match": true,
+    "complete_match": true,
+    "download_ms": 830.9025999624282,
+    "finished_utc": "2026-11-27T14:46:29.943849+00:00"
+  },
+  {
+    "recording": "index_press_2026-11-26_16-49-16_582006",
+    "mode": "verify",
+    "local_lines": 2004,
+    "cloud_lines": 2004,
+    "identical_lines": 2004,
+    "header_match": true,
+    "complete_match": true,
+    "download_ms": 762.3101999051869,
+    "finished_utc": "2026-11-27T14:46:30.710015+00:00"
+  },
+  {
+    "recording": "ring_press_retry2_2026-11-26_17-13-16_907328",
+    "mode": "verify",
+    "local_lines": 1684,
+    "cloud_lines": 1684,
+    "identical_lines": 1684,
+    "header_match": true,
+    "complete_match": true,
+    "download_ms": 617.3099000006914,
+    "finished_utc": "2026-11-27T14:46:31.331445+00:00"
+  },
+  {
+    "recording": "middle_press_2026-11-26_16-50-24_020866",
+    "mode": "verify",
+    "local_lines": 2013,
+    "cloud_lines": 2013,
+    "identical_lines": 2013,
+    "header_match": true,
+    "complete_match": true,
+    "download_ms": 655.975200003013,
+    "finished_utc": "2026-11-27T14:46:47.783973+00:00"
+  },
+  {
+    "recording": "SIMULATED_pipeline_test_2026-11-27_20-17-46_100062",
+    "mode": "verify",
+    "local_lines": 1831,
+    "cloud_lines": 1831,
+    "identical_lines": 1831,
+    "header_match": true,
+    "complete_match": true,
+    "download_ms": 668.0024999659508,
+    "finished_utc": "2026-11-27T14:48:49.502548+00:00"
+  }
+]
